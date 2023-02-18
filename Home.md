@@ -24,3 +24,11 @@ Minor revision doesn't allow breaking changes
 > > Calls that used to succeed now fail 
 
 > Meida Type
+> > > > Where can we define media type
+
+## Batch Operations
+### A batch operation MUST return a separate list for success and errors in the response. 
+
+## Naming and common terms
+We want our customers to be able to easily understand our APIs. To that end, field names, parameter names, and metric names are self-documenting. Most developers write code that leverages many APIs, and most customers consume multiple Advertising services. Arbitrary differences between service interfaces adds to customer confusion. It is much easier for customers to understand and adopt our services when we stay consistent with what they already know, both across Advertising API services and with commonly used terminology from the industry at large.
+
